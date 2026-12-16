@@ -1,7 +1,7 @@
 {
   "fingerprints": {
-    "all": "18bae34bfe56630849ba8ce695f0234bdb24bf77407796d28db8ee75a7e8f950",
-    "press": "106a58fb083eb383c106eca40f51dbf6a37e02a73836fa346426c99a8dce6b40",
+    "all": "c264603c84e3fbd1f2a84e34661a02ba69fd944933d18085f568be70cb8ce70d",
+    "press": "b40d533e5012f8b5eb5aa23d977b7f643222baa08de23f12e701655e7f0c28b9",
     "stories": "2d1c7c4b050edbd3f157fa2069bb67202d389f245529317143f3dc3595a255f2"
   },
   "items": {
@@ -130,6 +130,15 @@
       "source": "press",
       "summary": "SAN FRANCISCO, CA (January 9, 2026, updated June 15, 2026) — The San Francisco Museum of Modern Art (SFMOMA) announces its 2026 exhibition schedule, featuring works by a range of modern and contemporary artists. With new site-specific installations on the museum’s free-to-visit first floor…",
       "title": "SFMOMA Announces 2026 Exhibitions, Including Transformed Fisher Collection Galleries, Matisse’s Femme au chapeau, and RM x SFMOMA"
+    },
+    "https://www.sfmoma.org/press-release/sfmoma-announces-2027-schedule-led-by-dior-to-mcqueen-fashioning-form-and-major-retrospective-of-yoshitomo-nara/": {
+      "details_fetched": true,
+      "first_seen": "2026-12-16T22:13:06.503209+00:00",
+      "image": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/12/16115827/13.-Mikhael-Subotzky-and-Patrick-Waterhouse-Ponte-City-from-Yeoville-Ridge-2008-scaled.jpg",
+      "published": "2026-12-16T12:00:00-08:00",
+      "source": "press",
+      "summary": "SAN FRANCISCO, CA (December 16, 2026) — The San Francisco Museum of Modern Art (SFMOMA) announces its program of exhibitions during 2027, featuring modern and contemporary art, craft, fashion and design by artists in Northern California and beyond.",
+      "title": "SFMOMA Announces 2027 Schedule, Led by Dior to McQueen: Fashioning Form and Major Retrospective of Yoshitomo Nara"
     },
     "https://www.sfmoma.org/press-release/sfmoma-announces-first-fashion-exhibition-in-40-years/": {
       "details_fetched": true,
